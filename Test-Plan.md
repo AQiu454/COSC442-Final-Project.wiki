@@ -1,14 +1,7 @@
-**Software Test Plan (STP) Template**
-
-
-
-Items that are intended to stay in as part of your document are in **bold** ; explanatory comments are in _italic_ text.  Plain text is used where you might insert wording about your project.
-
+**Software Test Plan (STP)**
 
 
 This document is an annotated outline for a Software Test Plan, adapted from the IEEE Standard for Software Test Documentation (Std 829-1998).
-
-Tailor as appropriate.  Where you decide to omit a section, you might keep the header, but insert a comment saying why you omit the element.
 
 
 
