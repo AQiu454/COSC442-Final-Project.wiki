@@ -122,10 +122,7 @@ Each team member was responsible for 1/3 of the total packages of the project; A
 
 _Milestones_
 
-Was to be completed by Tuesday, April 24
-
-# th
-. This was accomplished.
+Was to be completed by Tuesday, April 24th. This was accomplished.
 
 _Schedules_
 
@@ -293,10 +290,7 @@ Each team member was responsible for determining what to create unit tests for w
 
 _Milestones_
 
-Was to be completed by Monday, May 14
-
-# th
-.
+Was to be completed by Monday, May 14th.
 
 _Schedules_
 
@@ -482,15 +476,9 @@ N/A, no resources were used other than the free tools listed in 8.2, and hardwar
 
 **Formatting:** Start immediately, end just before final submission.
 
-**Documentation:** Start after completion of all other tasks except formatting (around final week of testing), complete by Monday, May 14
+**Documentation:** Start after completion of all other tasks except formatting (around final week of testing), complete by Monday, May 14th.
 
-# th
-.
-
-**Unit Testing:** Start after refactoring is complete (around two weeks before submission), complete by Monday, May 14
-
-# th
-.
+**Unit Testing:** Start after refactoring is complete (around two weeks before submission), complete by Monday, May 14th.
 
 **Refactoring (includes both CodePro and SpotBugs refactoring):** Start after assignation of packages (April 24th), complete within 1 week.
 
